@@ -1,0 +1,3 @@
+userId,username,passwordHash,nic,fullName,contactNumber,deliveryAddress,email
+"CUS-1321360F","AseemDev","PBKDF2$210000$Wvn76YFAEuA0bMRoiHDrFw==$+Xh12m+EBpmqWuehYW2wFYTZ6/c23sNNnlQ1FgxrGsQ=","200315013351","Aseem Ibn Imthiyas","0759764114","854, Thandayal Road, Sainthamaruthu - 15","mhdaseem20196@gmail.com"
+"CUS-ADC74DE6","LahiruKumar001","PBKDF2$210000$qswG3nvsrhylPcF6N+CEqA==$UWxNbnMdeb2XvsNrXXniDOsADxCLu1QJ6SIL86x2q2A=","200356748876","Lahiru Kumar","0723456789","123, New Road, Dehiwala","lahiru@gmail.com"

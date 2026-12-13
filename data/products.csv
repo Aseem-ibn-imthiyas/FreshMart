@@ -1,0 +1,8 @@
+productId,productName,category,unitPrice,stockQuantity
+"PRD100","Fresh Carrots","VEGETABLES","450.00","20"
+"PRD101","Beans","VEGETABLES","120.00","5"
+"PRD102","Tomatoes","VEGETABLES","180.00","15"
+"PRD103","Apples","FRUITS","850.00","25"
+"PRD104","Bananas","FRUITS","250.00","40"
+"PRD105","Oranges","FRUITS","600.00","30"
+"PRD106","Mangoes","FRUITS","450.00","20"
