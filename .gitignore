@@ -1,17 +1,3 @@
-# Compiled Java files
-out/
-*.class
-
-# Temporary files
-sources.txt
-
-# IDE files
-.vscode/
-.idea/
-
-# Operating system files
-.DS_Store
-Thumbs.db
 
 data/*.csv
 out/
